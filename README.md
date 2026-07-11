@@ -3,7 +3,7 @@
 
 I build end-to-end analytical systems: predictive models, cloud data pipelines, and AI-powered tools that translate messy data into decisions that stick. My background spans data and AI consulting, mortgage document intelligence, ecommerce analytics, and graduate research across finance, healthcare, media, and operations.
 
-Currently open to full-time roles in **analytics**, **data science**, and **AI/product strategy** starting summer 2026.
+Currently open to full-time roles in **analytics**, **data science**, and **AI/product strategy** starting January 2027.
 
 ---
 
