@@ -51,7 +51,7 @@ Each project starts from a decision someone has to make, and ends with a recomme
 - **Perplexity Campus Activator**: hosted AI product events, 1,000+ new student users
 - **Project Manager**, Gawad Kalinga: delivered 30 solar lanterns and a generator to rural communities in the Philippines
 
-**M.S. Business Analytics**, USC Marshall (Dec 2026) · **B.A. International Business**, UC San Diego (Cum Laude, Phi Beta Kappa)
+**M.S. Business Analytics**, USC Marshall · **B.A. International Business**, UC San Diego (Cum Laude, Phi Beta Kappa)
 
 ---
 
